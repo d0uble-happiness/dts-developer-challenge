@@ -37,8 +37,8 @@ This solution demonstrates modern full-stack development practices with a Spring
 
 This project is split across multiple repositories for better organization:
 
-- **[Frontend Repository](https://github.com/steve-davey/hmcts-dev-test-frontend)** - Express.js web application
-- **[Backend Repository](https://github.com/steve-davey/hmcts-dev-test-backend)** - Spring Boot REST API
+- **[Frontend Repository](https://github.com/d0uble-happiness/hmcts-dev-test-frontend)** - Express.js web application
+- **[Backend Repository](https://github.com/d0uble-happiness/hmcts-dev-test-backend)** - Spring Boot REST API
 
 ## Case Management Features
 
